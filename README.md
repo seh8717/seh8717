@@ -16,6 +16,7 @@ the engineering work around it with AI.
 |---|---|
 | [baregate](https://github.com/seh8717/baregate) | Firmware binary equivalence gate (ELF, Intel HEX, linker map) and bare-metal C checks for CI |
 | [databook-mcp](https://github.com/seh8717/databook-mcp) | MCP server that lets AI agents search long hardware datasheets with page citations |
+| [deckink](https://github.com/seh8717/deckink) | PowerPoint layout and typography linter with optional measurement of rendered text in desktop PowerPoint |
 
 **Tools:** CAD · MATLAB/Simulink · Embedded C · Python · AI agents
 
